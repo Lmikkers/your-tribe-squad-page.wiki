@@ -14,3 +14,10 @@ We hebben elk 8 schetsen gemaakt waar we verschillende manieren van een overzich
 
 We hebben onze 8 schetsen vergeleken en hebben daarvan eentje gekozen wat ons goed lijkt als ontwerp.
 
+Gezamenlijke schetsen
+![image](https://github.com/Lmikkers/your-tribe-squad-page/assets/94455811/955d179e-6ce6-4f01-b1c8-bf0d3ed1ceef)
+![image](https://github.com/Lmikkers/your-tribe-squad-page/assets/94455811/ccebf65f-8172-464e-8a84-225ad0ee71aa)
+![image](https://github.com/Lmikkers/your-tribe-squad-page/assets/94455811/c5e4ee18-f9d3-4d29-b468-33cc8e1dfe68)
+
+
+
