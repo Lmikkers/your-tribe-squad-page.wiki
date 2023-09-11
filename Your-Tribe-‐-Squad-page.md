@@ -20,6 +20,7 @@ We hebben onze 8 schetsen vergeleken en hebben daarvan eentje gekozen wat ons go
 ![image](https://github.com/Lmikkers/your-tribe-squad-page/assets/94455811/c5e4ee18-f9d3-4d29-b468-33cc8e1dfe68)
 
 ## Breakdown schets
+![image](https://github.com/Lmikkers/your-tribe-squad-page/assets/94455811/91a3f39f-1aec-46fe-a059-763d0d9cdcbc)
 ![image](https://github.com/Lmikkers/your-tribe-squad-page/assets/94455811/3924bef0-9fe7-4951-805b-f199cac1ac46)
 ![image](https://github.com/Lmikkers/your-tribe-squad-page/assets/94455811/21f54b87-494a-4fec-af32-2bf47ee27c81)
 
