@@ -11,6 +11,8 @@ We hebben elk 8 schetsen gemaakt waar we verschillende manieren van een overzich
 
 **Larissa**
 ![image](https://github.com/Lmikkers/your-tribe-squad-page/assets/94455811/d4103cbc-e0d6-400a-8fda-fbfe763f5b1e)
+**Zoë**
+![IMG_3213](https://github.com/Lmikkers/your-tribe-squad-page/assets/144004461/3f17dd55-d45c-4707-ac46-3d970b026fa0)
 
 We hebben onze 8 schetsen vergeleken en hebben daarvan eentje gekozen wat ons goed lijkt als ontwerp.
 
